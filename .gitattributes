@@ -1,1 +1,4 @@
 * text=auto eol=lf
+# Windows 배치 파일은 CRLF여야 cmd에서 안 깨짐
+*.bat text eol=crlf
+*.jar binary
