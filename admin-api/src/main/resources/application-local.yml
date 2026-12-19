@@ -1,0 +1,10 @@
+# infra docker compose 기본값, .env에 값이 있으면 그쪽 우선
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/capstone}
+    username: ${DB_USERNAME:capstone}
+    password: ${DB_PASSWORD:change-me}
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
